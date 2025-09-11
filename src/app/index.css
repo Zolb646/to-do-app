@@ -15,21 +15,11 @@ body {
   margin-top: 100px;
   border-radius: 10px;
   box-shadow: 0 0 40px rgba(0, 255, 255, 0.3);
+  backdrop-filter: blur(15px);
 }
 #container:hover {
   box-shadow: 0 0 50px rgba(0, 255, 255, 0.6);
   transform: scale(1.02);
-}
-@keyframes glowPulse {
-  0% {
-    text-shadow: 0 0 5px #fff, 0 0 15px #ff008c, 0 0 30px #ff008c;
-  }
-  50% {
-    text-shadow: 0 0 10px #fff, 0 0 25px #00fffb, 0 0 50px #00fffb;
-  }
-  100% {
-    text-shadow: 0 0 5px #fff, 0 0 15px #ff008c, 0 0 30px #ff008c;
-  }
 }
 #con {
   width: 350px;
@@ -53,6 +43,7 @@ body {
   font-size: 16px;
   font-weight: 400;
   text-align: center;
+  margin: 15px 0;
 }
 #footer-con a {
   color: #3b73ed;
@@ -79,7 +70,7 @@ body {
   width: 100%;
   height: max-content;
   font-size: 30px;
-  font-weight: 600;
+  font-weight: 700;
   font-style: bold;
   color: black;
   text-align: center;
@@ -116,6 +107,7 @@ body {
   display: flex;
   gap: 10px;
   height: 24%;
+  margin: 15px 0;
 }
 .butt {
   height: 100%;
@@ -182,4 +174,18 @@ body {
 
 .clear-button:hover {
   color: #b30000;
+}
+
+@keyframes rollDice {
+  0% {
+    transform: rotate(0deg) scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: rotate(360deg) scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(720deg) scale(1);
+  }
 }

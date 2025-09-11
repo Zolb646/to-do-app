@@ -25,6 +25,7 @@ export default function Home() {
     ]);
     setInput("");
   };
+
   const toggleTask = (id) => {
     const updatedTasks = tasks.map((task) =>
       task.id === id
@@ -156,7 +157,10 @@ export default function Home() {
           )}
         </div>
         <div id="footer-con">
-          Powered by <a href="">Pinecone academy</a>
+          Powered by{" "}
+          <a href="https://pinecone.mn/" target="_blank">
+            Pinecone academy
+          </a>
         </div>
       </div>
     </div>
